@@ -1,0 +1,1 @@
+This repository contains basic Python coding exercises completed as part of my AI & ML coursework.The programs focus on core programming concepts such as variables, loops, conditionals, functions, and basic problem-solving.
